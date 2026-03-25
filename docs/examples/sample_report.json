@@ -1,0 +1,32 @@
+{
+  "timestamp": "2024-11-10T14:30:00.123456",
+  "host": "meu-servidor",
+  "os": "Linux",
+  "findings": [
+    {
+      "category": "Portas",
+      "severity": "HIGH",
+      "description": "Porta 445 aberta: SMB (alvo frequente de ransomware)"
+    },
+    {
+      "category": "Portas",
+      "severity": "HIGH",
+      "description": "Porta 23 aberta: Telnet (sem criptografia)"
+    },
+    {
+      "category": "Permissões",
+      "severity": "MEDIUM",
+      "description": "Arquivo world-writable: /tmp/script.sh"
+    },
+    {
+      "category": "Arquivos",
+      "severity": "LOW",
+      "description": "Extensão suspeita: /home/user/Downloads/tool.exe"
+    },
+    {
+      "category": "Hardening",
+      "severity": "MEDIUM",
+      "description": "Firewall ufw inativo"
+    }
+  ]
+}

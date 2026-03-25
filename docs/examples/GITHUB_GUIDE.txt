@@ -1,0 +1,91 @@
+# 📘 Guia: Como Publicar no GitHub
+
+## PASSO A PASSO COMPLETO
+
+### 1. Crie uma conta no GitHub
+   → Acesse: https://github.com
+   → Clique em "Sign up"
+   → Preencha: nome, e-mail, senha
+
+### 2. Instale o Git no seu computador
+   → Windows : https://git-scm.com/download/win
+   → Linux   : sudo apt install git
+   → Mac     : brew install git
+
+### 3. Configure o Git (uma única vez)
+   git config --global user.name  "Seu Nome"
+   git config --global user.email "seu@email.com"
+
+### 4. Crie o repositório no GitHub
+   → Acesse: https://github.com/new
+   → Nome sugerido: security-scanner
+   → Deixe como PUBLIC (aparece no portfólio)
+   → NÃO marque "Initialize repository"
+   → Clique em "Create repository"
+
+### 5. Organize os arquivos na sua máquina
+   Crie esta estrutura de pastas:
+
+   security-scanner/
+   ├── security_scanner.py
+   ├── README.md
+   ├── LICENSE
+   ├── CHANGELOG.md
+   ├── requirements.txt
+   ├── .gitignore
+   ├── docs/
+   │   └── CONTRIBUTING.md
+   └── examples/
+       └── sample_report.json
+
+### 6. Publique no GitHub
+   Abra o terminal dentro da pasta security-scanner/ e rode:
+
+   git init
+   git add .
+   git commit -m "feat: initial commit - security scanner v1.0.0"
+   git branch -M main
+   git remote add origin https://github.com/SEU_USUARIO/security-scanner.git
+   git push -u origin main
+
+   (substitua SEU_USUARIO pelo seu nome de usuário do GitHub)
+
+### 7. Personalize o repositório no GitHub
+   → Clique em ⚙️ Settings (na página do repositório)
+   → Em "About" (canto superior direito), clique no ⚙️
+   → Adicione uma descrição: "🛡️ Scanner de vulnerabilidades e análise de segurança em Python"
+   → Adicione topics (tags): python, security, cybersecurity, vulnerability-scanner, hacking-tools
+
+### 8. Ative o GitHub Pages (opcional — para ter uma página web)
+   → Settings → Pages → Source: main → /docs
+   → Seu projeto ficará acessível em:
+     https://SEU_USUARIO.github.io/security-scanner
+
+---
+
+## DICAS DE PORTFÓLIO
+
+✔ Coloque o link do repositório no seu LinkedIn
+✔ Escreva um post no LinkedIn explicando o projeto
+✔ Adicione uma foto/screenshot do terminal rodando
+✔ Mantenha o repositório atualizado (commits frequentes impressionam)
+✔ Responda Issues e Pull Requests de outros devs
+
+---
+
+## EXEMPLO DE POST NO LINKEDIN
+
+"🛡️ Acabei de publicar meu projeto de Security Scanner em Python!
+
+A ferramenta realiza análise de vulnerabilidades detectando:
+✅ Portas abertas perigosas
+✅ Permissões inseguras em arquivos
+✅ Processos suspeitos em execução
+✅ Arquivos com extensões maliciosas
+✅ Configurações de hardening do SO
+
+Tudo isso sem dependências externas — apenas Python puro!
+
+🔗 GitHub: https://github.com/SEU_USUARIO/security-scanner
+
+#Python #Cybersecurity #Security #OpenSource #Portfolio"

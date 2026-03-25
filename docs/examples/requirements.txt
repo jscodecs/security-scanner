@@ -1,0 +1,10 @@
+# Security Scanner — Dependências
+# Este projeto usa apenas a biblioteca padrão do Python (stdlib).
+# Nenhuma instalação adicional é necessária para o uso básico.
+
+# Para funcionalidades futuras (opcionais):
+# requests>=2.31.0        # Integração com VirusTotal API
+# yara-python>=4.3.1      # Suporte a regras YARA
+# python-magic>=0.4.27    # Detecção de tipo de arquivo por magic bytes
+# rich>=13.0.0            # Terminal mais bonito
+# jinja2>=3.1.2           # Geração de relatório HTML
