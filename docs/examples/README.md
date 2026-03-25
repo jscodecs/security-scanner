@@ -29,15 +29,15 @@
 ──────────────────────────────────────────────────
   [✘] Porta   445 ABERTA  → SMB (alvo frequente de ransomware)
   [✘] Porta  3389 ABERTA  → RDP (acesso remoto)
-  [✔] Porta    22 aberta  → SSH
+  [✘] Porta    22 aberta  → SSH
 
 ──────────────────────────────────────────────────
   7. RELATÓRIO FINAL
 ──────────────────────────────────────────────────
   Total de achados: 3
   CRÍTICO  : 0
-  ALTO     : 2
-  MÉDIO    : 1
+  ALTO     : 0
+  MÉDIO    : 0
   BAIXO    : 0
 ```
 
@@ -178,7 +178,7 @@ Distribuído sob a licença MIT. Veja [LICENSE](LICENSE) para mais informações
 
 ## 👨‍💻 Autor
 
-Feito com ❤️ por **[Seu Nome]**
+Feito por **[codecs]**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/seu-perfil)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/seu-usuario)
